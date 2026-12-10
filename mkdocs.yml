@@ -1,0 +1,5 @@
+site_name: "Custom Tattoo Design & Stencil Field Guide (2026)"
+theme:
+  name: readthedocs
+nav:
+  - Field Guide: index.md
